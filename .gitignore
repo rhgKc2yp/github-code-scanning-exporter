@@ -1,0 +1,18 @@
+# Generated vulnerability reports (may contain sensitive source code)
+vulnerabilities.csv
+vulnerabilities.json
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
